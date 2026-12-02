@@ -175,7 +175,7 @@ Note: Exclusive creation is subject to filesystem and platform behavior. Do not 
 The same flags can be used with `fs.openSync()`.
 
 ```js
-const fs = require("node:fs");
+import fs from "node:fs";
 
 try {
   const fd = fs.openSync("example.txt", "r");
@@ -200,7 +200,7 @@ For normal application code, prefer asynchronous operations.
 The same file flags work with `node:fs/promises`.
 
 ```js
-const fs = require("node:fs/promises");
+import fs from "node:fs/promises";
 
 async function openFile() {
   let fileHandle;
