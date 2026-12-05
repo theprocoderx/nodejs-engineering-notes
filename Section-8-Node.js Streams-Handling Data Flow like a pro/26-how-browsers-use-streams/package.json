@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch well-form-app.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6"
+  }
+}
