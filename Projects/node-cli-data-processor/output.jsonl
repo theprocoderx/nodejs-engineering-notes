@@ -1,0 +1,8 @@
+
+> node-cli-data-processor@1.0.0 start
+> node src/cli.js
+
+{"id":1,"name":"Anant Singh","active":true}
+{"id":2,"name":"Rahul Kumar","active":false}
+{"id":3,"name":"Aman Sharma","active":true}
+{"id":4,"name":"Priya Sharma","active":true}

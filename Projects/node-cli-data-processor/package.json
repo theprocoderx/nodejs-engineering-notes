@@ -1,0 +1,10 @@
+{
+  "name": "node-cli-data-processor",
+  "version": "1.0.0",
+  "description": "A JSONL data processor built with Node.js standard streams",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/cli.js"
+  }
+}
