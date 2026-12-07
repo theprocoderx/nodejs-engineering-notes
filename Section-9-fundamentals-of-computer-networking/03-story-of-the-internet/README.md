@@ -394,3 +394,20 @@ Your application depends on networking concepts developed over decades:
 - Client-server architecture
 
 Understanding their foundations will make it easier to understand what happens behind the scenes when your backend communicates with other systems.
+
+---
+
+## 15. Lesson 03 — Key Takeaways
+
+The most important things to remember:
+
+1. The Internet developed from research into connecting geographically separated computers.
+2. ARPANET was an important predecessor of the modern Internet.
+3. Packet switching made efficient communication over shared network infrastructure possible.
+4. Internetworking enabled different independent networks to communicate.
+5. Vint Cerf and Robert Kahn played major roles in developing TCP/IP.
+6. January 1, 1983, marked the major transition of ARPANET to TCP/IP.
+7. NSFNET helped expand academic and research networking.
+8. Commercial Internet access expanded significantly during the 1990s.
+9. The Internet and the World Wide Web are different things.
+10. The modern Internet is a global network of interconnected networks.
