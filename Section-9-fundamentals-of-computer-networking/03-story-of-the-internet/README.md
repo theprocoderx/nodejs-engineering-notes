@@ -397,7 +397,7 @@ Understanding their foundations will make it easier to understand what happens b
 
 ---
 
-## 15. Lesson 03 — Key Takeaways
+## 15. Key Takeaways
 
 The most important things to remember:
 
