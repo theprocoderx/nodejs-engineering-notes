@@ -33,12 +33,28 @@ Through this learning journey, I aim to:
 - Understand application deployment, CI/CD, and observability.
 - Develop secure, scalable, and maintainable backend applications.
 
+## Current Learning Progress
+
+**Currently studying:** Section 09 — Fundamentals of Computer Networking
+
+**Current position:** Lesson 23 — Understanding IPv6 Address in Depth
+
+**Progress:** Actively working through the networking curriculum, combining theoretical concepts with practical networking experiments and documentation.
+
+| Learning Activity                    | Status      |
+| :----------------------------------- | :---------- |
+| Node.js Fundamentals                 | Completed   |
+| Event-Driven Architecture            | Completed   |
+| Node.js Streams                      | Completed   |
+| Computer Networking                  | In Progress |
+| Networking with Core Node.js Modules | Upcoming    |
+
 ## Learning Roadmap
 
 This repository follows a structured Node.js course consisting of 25 sections.
 
-| #   | Section                                    | Lessons | Status      |
-| --- | ------------------------------------------ | ------: | ----------- |
+|  #  | Section                                    | Lessons | Status      |
+| :-: | :----------------------------------------- | ------: | :---------- |
 | 01  | Introduction to Backend and Node.js        |      13 | Completed   |
 | 02  | Basics of Terminal                         |       9 | Completed   |
 | 03  | Basics of OS                               |      14 | Completed   |
@@ -46,8 +62,8 @@ This repository follows a structured Node.js course consisting of 25 sections.
 | 05  | Data Representation in Computing           |      14 | Completed   |
 | 06  | Mastering Buffers                          |      15 | Completed   |
 | 07  | Event-Driven Architecture and EventEmitter |       5 | Completed   |
-| 08  | Node.js Streams                            |      27 | In Progress |
-| 09  | Fundamentals of Computer Networking        |      41 | Pending     |
+| 08  | Node.js Streams                            |      27 | Completed   |
+| 09  | Fundamentals of Computer Networking        |      41 | In Progress |
 | 10  | Networking with Core Node.js Modules       |      29 | Pending     |
 | 11  | Building RESTful CRUD APIs with Express.js |      47 | Pending     |
 | 12  | Database Fundamentals with MongoDB         |      64 | Pending     |
@@ -160,6 +176,7 @@ The following official resources are useful references throughout this learning 
 ## License
 
 This repository is licensed under the MIT License.
+
 See the [LICENSE](LICENSE) file for details.
 
 **Learn. Build. Understand. Repeat.**
