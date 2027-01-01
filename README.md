@@ -35,51 +35,53 @@ Through this learning journey, I aim to:
 
 ## Current Learning Progress
 
-**Currently studying:** Section 09 — Fundamentals of Computer Networking
+**Recently completed:** Section 09 — Fundamentals of Computer Networking
 
-**Current position:** Lesson 23 — Understanding IPv6 Address in Depth
+**Completed lessons:** 41/41
 
-**Progress:** Actively working through the networking curriculum, combining theoretical concepts with practical networking experiments and documentation.
+**Next section:** Section 10 — Networking with Core Node.js Modules
 
-| Learning Activity                    | Status      |
-| :----------------------------------- | :---------- |
-| Node.js Fundamentals                 | Completed   |
-| Event-Driven Architecture            | Completed   |
-| Node.js Streams                      | Completed   |
-| Computer Networking                  | In Progress |
-| Networking with Core Node.js Modules | Upcoming    |
+Section 09 covered fundamental computer networking concepts through theoretical study, practical implementations, command-line experiments, and network traffic analysis using Wireshark.
+
+| Learning Activity                    | Status    |
+| :----------------------------------- | :-------- |
+| Node.js Fundamentals                 | Completed |
+| Event-Driven Architecture            | Completed |
+| Node.js Streams                      | Completed |
+| Computer Networking                  | Completed |
+| Networking with Core Node.js Modules | Upcoming  |
 
 ## Learning Roadmap
 
 This repository follows a structured Node.js course consisting of 25 sections.
 
-|  #  | Section                                    | Lessons | Status      |
-| :-: | :----------------------------------------- | ------: | :---------- |
-| 01  | Introduction to Backend and Node.js        |      13 | Completed   |
-| 02  | Basics of Terminal                         |       9 | Completed   |
-| 03  | Basics of OS                               |      14 | Completed   |
-| 04  | Fundamentals of Node.js                    |      22 | Completed   |
-| 05  | Data Representation in Computing           |      14 | Completed   |
-| 06  | Mastering Buffers                          |      15 | Completed   |
-| 07  | Event-Driven Architecture and EventEmitter |       5 | Completed   |
-| 08  | Node.js Streams                            |      27 | Completed   |
-| 09  | Fundamentals of Computer Networking        |      41 | In Progress |
-| 10  | Networking with Core Node.js Modules       |      29 | Pending     |
-| 11  | Building RESTful CRUD APIs with Express.js |      47 | Pending     |
-| 12  | Database Fundamentals with MongoDB         |      64 | Pending     |
-| 13  | MVC Architecture with Mongoose             |      29 | Pending     |
-| 14  | Authentication and Authorization           |      64 | Pending     |
-| 15  | Role-Based Access Control (RBAC)           |      10 | Pending     |
-| 16  | Redis Essentials                           |      29 | Pending     |
-| 17  | Securing Node.js Applications              |      42 | Pending     |
-| 18  | AWS S3 Integration                         |      36 | Pending     |
-| 19  | Payment Gateway Integration                |      43 | Pending     |
-| 20  | Deployment and CI/CD                       |      40 | Pending     |
-| 21  | Serverless Computing with AWS Lambda       |      22 | Pending     |
-| 22  | Observability Fundamentals                 |      64 | Pending     |
-| 23  | Node.js Under the Hood                     |       1 | Pending     |
-| 24  | Building VeoLMS: Idea to Production        |       1 | Pending     |
-| 25  | Live Sessions                              |       5 | Pending     |
+|  #  | Section                                    | Lessons | Status    |
+| :-: | :----------------------------------------- | ------: | :-------- |
+| 01  | Introduction to Backend and Node.js        |      13 | Completed |
+| 02  | Basics of Terminal                         |       9 | Completed |
+| 03  | Basics of OS                               |      14 | Completed |
+| 04  | Fundamentals of Node.js                    |      22 | Completed |
+| 05  | Data Representation in Computing           |      14 | Completed |
+| 06  | Mastering Buffers                          |      15 | Completed |
+| 07  | Event-Driven Architecture and EventEmitter |       5 | Completed |
+| 08  | Node.js Streams                            |      27 | Completed |
+| 09  | Fundamentals of Computer Networking        |      41 | Completed |
+| 10  | Networking with Core Node.js Modules       |      29 | Upcoming  |
+| 11  | Building RESTful CRUD APIs with Express.js |      47 | Pending   |
+| 12  | Database Fundamentals with MongoDB         |      64 | Pending   |
+| 13  | MVC Architecture with Mongoose             |      29 | Pending   |
+| 14  | Authentication and Authorization           |      64 | Pending   |
+| 15  | Role-Based Access Control (RBAC)           |      10 | Pending   |
+| 16  | Redis Essentials                           |      29 | Pending   |
+| 17  | Securing Node.js Applications              |      42 | Pending   |
+| 18  | AWS S3 Integration                         |      36 | Pending   |
+| 19  | Payment Gateway Integration                |      43 | Pending   |
+| 20  | Deployment and CI/CD                       |      40 | Pending   |
+| 21  | Serverless Computing with AWS Lambda       |      22 | Pending   |
+| 22  | Observability Fundamentals                 |      64 | Pending   |
+| 23  | Node.js Under the Hood                     |       1 | Pending   |
+| 24  | Building VeoLMS: Idea to Production        |       1 | Pending   |
+| 25  | Live Sessions                              |       5 | Pending   |
 
 ## Technologies and Tools
 
@@ -91,6 +93,9 @@ This repository follows a structured Node.js course consisting of 25 sections.
 - Redis
 - Git and GitHub
 - VS Code
+- Wireshark
+- Windows PowerShell
+- Linux and WSL
 
 Additional technologies will be introduced as I progress through the curriculum.
 
